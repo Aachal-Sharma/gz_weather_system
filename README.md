@@ -114,6 +114,10 @@ Contributions, suggestions, and improvements from the community are welcome.
 
 ---
 
+🎥 Demo Video
+https://youtu.be/P92mhkFQjMM
+
+---
 # Contributors
 
 This project was developed with **equal contribution** from:
